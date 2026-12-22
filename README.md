@@ -25,8 +25,6 @@ Userstyle/CSS to make scrollbars thinner, in dark mode. (meant for dark-mode)
 > Want light mode usage? You can change the 1st value "scrollbar-color" which is hexcode- to #8b8b8b [default color of white scrollbar], which is the scrollbar color of light mode (or change it to any color you want).
 > 
 > You can change the ":where(*)" to "html, body" if you don't like how the styling overrides all elements.
-> 
-> spoo.me/thin-only-css < NEW: thin scrollbars for light mode/normal Chrome.
 
 ## 📁 Other ways to install
 For userstyle managers other than Stylus or a custom-compiled version, please refer to the source code or use your manager's "Import" function with the raw URL.
